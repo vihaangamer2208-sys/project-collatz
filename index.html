@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Project Collatz | Interactive Explorer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+    <h1>PROJECT COLLATZ</h1>
+    <p>The Interactive Explorer of the 3n + 1 Conjecture</p>
+</header>
+
+
+<section class="card input-box">
+
+<h2>Enter a Positive Integer</h2>
+
+<input 
+id="numberInput" 
+type="number" 
+placeholder="Example: 27"
+min="1">
+
+<button onclick="startCollatz()">
+Explore
+</button>
+
+</section>
+
+
+<section class="card">
+
+<h2>Journey To 1</h2>
+
+<div id="sequence">
+Your sequence will appear here...
+</div>
+
+</section>
+
+
+<section class="stats">
+
+<div class="card">
+<h3>Steps</h3>
+<p id="steps">0</p>
+</div>
+
+<div class="card">
+<h3>Highest Value</h3>
+<p id="highest">0</p>
+</div>
+
+<div class="card">
+<h3>Odd Operations</h3>
+<p id="odd">0</p>
+</div>
+
+<div class="card">
+<h3>Even Operations</h3>
+<p id="even">0</p>
+</div>
+
+</section>
+
+
+<section class="card graph">
+
+<h2>Sequence Graph</h2>
+
+<canvas id="collatzChart"></canvas>
+
+</section>
+
+
+<section class="card info">
+
+<h2>About The Conjecture</h2>
+
+<p>
+The Collatz Conjecture states that for any positive integer:
+</p>
+
+<p>
+If it is even → divide by 2
+<br>
+If it is odd → multiply by 3 and add 1
+</p>
+
+<p>
+Repeat the process. The question is whether every number eventually reaches 1.
+</p>
+
+</section>
+
+
+<footer>
+
+<p>
+Created for Mathematical Research Competition
+</p>
+<section class="card">
+
+<h2>Discovery Mode 🎲</h2>
+
+<p>Generate a random number and explore its Collatz journey.</p>
+
+<button onclick="randomCollatz()">
+Random Number
+</button>
+
+</section>
+
+
+<section class="card">
+
+<h2>Compare Mode ⚔️</h2>
+
+<input id="num1" type="number" placeholder="Number 1">
+
+<input id="num2" type="number" placeholder="Number 2">
+
+<button onclick="compareNumbers()">
+Compare
+</button>
+
+<p id="comparison"></p>
+
+</section>
+
+
+<section class="card">
+
+<h2>Achievements 🏆</h2>
+
+<p id="achievement">
+Explore numbers to unlock achievements.
+</p>
+
+</section>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

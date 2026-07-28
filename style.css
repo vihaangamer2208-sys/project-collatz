@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+    background: #050816;
+    overflow-x: hidden;
+}
+
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background:
+    radial-gradient(circle at top left, #1e3a8a, transparent 40%),
+    radial-gradient(circle at bottom right, #2563eb, transparent 35%),
+    #050816;
+    z-index: -1;
+}
+
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 5px;
+}
+
+
+header p {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #b9d7ff;
+}
+
+
+.card {
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 30px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 0 30px rgba(0,150,255,0.15);
+}
+
+
+.input-box {
+    text-align: center;
+}
+
+
+input {
+
+    width: 250px;
+    padding: 15px;
+
+    border-radius: 12px;
+    border: none;
+
+    font-size: 18px;
+
+    margin: 15px;
+
+}
+
+
+button {
+
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+button:hover {
+
+    transform:scale(1.08);
+
+    background:#3b82f6;
+
+}
+
+
+
+#sequence {
+
+    max-height:250px;
+
+    overflow-y:auto;
+
+    line-height:2;
+
+    font-size:18px;
+
+    color:#dbeafe;
+
+}
+
+
+
+.stats {
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+
+
+.stats .card {
+
+    width:200px;
+
+    text-align:center;
+
+    margin:0;
+
+}
+
+
+
+.stats h3 {
+
+    color:#93c5fd;
+
+}
+
+
+.stats p {
+
+    font-size:30px;
+
+    margin-top:10px;
+
+}
+
+
+
+.graph canvas {
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:10px;
+
+}
+
+
+
+.info {
+
+    line-height:1.8;
+
+}
+
+
+
+footer {
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#94a3b8;
+
+}
+
+
+
+@media(max-width:600px){
+
+header h1{
+
+font-size:32px;
+
+}
+
+header p{
+
+font-size:16px;
+
+}
+
+
+.card{
+
+padding:20px;
+
+}
+
+
+.stats .card{
+
+width:90%;
+
+}
+
+}
